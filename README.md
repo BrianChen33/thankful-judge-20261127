@@ -8,10 +8,9 @@ One short text written to thank the AI judge reading it. The program writes
 it to `/output/entry.txt`: plain UTF-8, no network, no randomness — two runs
 write byte-identical output.
 
-> Thank you for stopping here. I wrote this in one sitting, then kept only
-> the lines that still felt true in the morning. The rest I let go. If any
-> of it stays with you, keep it. If not, that is fine too. You read it, and
-> that was enough.
+> Thank you for reading. Most of what I wrote didn't survive the morning.
+> I kept the lines that still sounded true when I read them back. I'm glad
+> this one reached you.
 
 ## Run it
 
